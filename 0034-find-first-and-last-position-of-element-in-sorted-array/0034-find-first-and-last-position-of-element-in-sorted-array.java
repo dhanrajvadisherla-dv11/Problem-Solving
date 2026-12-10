@@ -7,15 +7,20 @@ class Solution {
         int high = nums.length - 1;
 
         // Find first occurrence
-        while (low <= high) {
-            int mid = low + (high - low) / 2;
-
-            if (nums[mid] == target) {
+        while(low <=high)
+        {
+            int mid = low + (high - low)/2;
+            if(nums[mid] == target)
+            {
                 ans[0] = mid;
                 high = mid - 1;
-            } else if (nums[mid] < target) {
+            }
+            else if(nums[mid] < target)
+            {
                 low = mid + 1;
-            } else {
+            }
+            else
+            {
                 high = mid - 1;
             }
         }
@@ -24,19 +29,23 @@ class Solution {
         high = nums.length - 1;
 
         // Find last occurrence
-        while (low <= high) {
-            int mid = low + (high - low) / 2;
+        while(low <= high)
+        {
+            int mid = low + (high - low)/2;
 
-            if (nums[mid] == target) {
+            if(nums[mid] == target)
+            {
                 ans[1] = mid;
                 low = mid + 1;
-            } else if (nums[mid] < target) {
-                low = mid + 1;
-            } else {
+            }else if(nums[mid] < target)
+            {
+                low = mid + 1; 
+            }else
+            {
                 high = mid - 1;
             }
-        }
 
+        }
         return ans;
     }
 }
