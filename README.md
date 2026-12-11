@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0229-majority-element-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0048-rotate-image) |
 | [2235-add-two-integers](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/2235-add-two-integers) |
 | [3099-harshad-number](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/3099-harshad-number) |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0013-roman-to-integer) |
 | [0344-reverse-string](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0344-reverse-string) |
 ## Matrix
 |  |
