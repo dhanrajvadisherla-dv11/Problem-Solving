@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0912-sort-an-array) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Hash Table
 |  |
 | ------- |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0704-binary-search) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Dynamic Programming
 |  |
 | ------- |
