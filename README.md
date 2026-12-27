@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0069-sqrtx) |
 | [2235-add-two-integers](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/2235-add-two-integers) |
 | [3099-harshad-number](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/3099-harshad-number) |
+| [3894-traffic-signal-color](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0013-roman-to-integer) |
 | [0344-reverse-string](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0344-reverse-string) |
+| [3894-traffic-signal-color](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -167,4 +169,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0069-sqrtx) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
