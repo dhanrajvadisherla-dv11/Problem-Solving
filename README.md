@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0229-majority-element-ii](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0229-majority-element-ii) |
+| [0240-search-a-2d-matrix-ii](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0287-find-the-duplicate-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0540-single-element-in-a-sorted-array) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0240-search-a-2d-matrix-ii](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0704-binary-search) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0240-search-a-2d-matrix-ii) |
 | [0912-sort-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -164,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0240-search-a-2d-matrix-ii) |
 ## Database
 |  |
 | ------- |
