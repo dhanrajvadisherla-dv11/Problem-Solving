@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1901-find-a-peak-element-ii](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1901-find-a-peak-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0645-set-mismatch) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -163,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0013-roman-to-integer) |
 | [0344-reverse-string](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0344-reverse-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
