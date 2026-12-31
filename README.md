@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0013-roman-to-integer) |
 | [0344-reverse-string](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0344-reverse-string) |
 | [1021-remove-outermost-parentheses](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/3894-traffic-signal-color) |
 ## Matrix
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0042-trapping-rain-water) |
 | [1021-remove-outermost-parentheses](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -204,4 +206,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
