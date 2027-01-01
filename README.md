@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0704-binary-search) |
@@ -207,4 +208,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
