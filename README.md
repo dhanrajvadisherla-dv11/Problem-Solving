@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0645-set-mismatch) |
+| [1796-second-largest-digit-in-a-string](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/0344-reverse-string) |
 | [1021-remove-outermost-parentheses](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/dhanrajvadisherla-dv11/Problem-Solving/tree/master/3894-traffic-signal-color) |
 ## Matrix
